@@ -4,9 +4,6 @@
 
 > Ideal for document analysis, contract review, resume Q&A, and building AI-powered document search systems.
 
-## ✅ GitHub Repository Summary (About Section)
-Build a powerful PDF Chat Assistant using Node.js, LangChain, and Google Gemini. Upload PDFs, extract content, and interact with them using natural language queries powered by Gemini LLM. Ideal for document Q&A, contract analysis, resume review, and more.
-
 ---
 
 ## ⭐ Features
@@ -131,6 +128,10 @@ Use Postman or Insomnia to:
 
 2. Then POST to `/api/chat/ask` with your question
 
+## Demo Link
+
+[Demo](https://jam.dev/c/b569bc2b-6417-49ad-87ce-5672bbc63a22)
+
 ## 📄 License
 MIT License
 
@@ -140,26 +141,3 @@ LangChain
 Google Generative AI (Gemini)
 
 pdf-parse
-
-## For GitHub Repo Keyword
-
-pdf-chat-assistant
-langchain
-google-gemini
-gemini-llm
-pdf-question-answering
-nodejs-llm
-document-ai
-vector-search
-faiss
-rag
-semantic-search
-ai-chatbot
-gemini-api
-document-qa
-openai-alternative
-pdf-chatbot
-llm-backend
-langchain-nodejs
-ai-pdf-reader
-pdf-chat-node
